@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ኢትዮ–ጎርጎርዮሳዊ ዘመን መቁጠሪያ | Ethiopian–Gregorian Calendar</title>
+  <link rel="stylesheet" href="pia.css" />
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR (HORIZONTAL) -->
+  <header>
+    <div class="nav">
+
+      <nav class="menu">
+        <a href="#home">🏠Home</a>
+        <a href="#converter">📅 Converter</a>
+        <a href="#holidays">☆Holidays</a>
+        <a href="#about">ⓘAbout</a>
+      </nav>
+
+      <!-- Flag Emblem -->
+      <div class="flag">
+        <div class="green" id="stripe"></div>
+        <div class="yellow" id="stripe"></div>
+        <div class="red" id="stripe"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT (ALL STACKED VERTICALLY) -->
+  <main>
+
+    <!-- 1. HOME SECTION -->
+    <section id="home" class="section">
+      <div class="home">
+        <div class="text">
+          <h1>ኢትዮ–ጎርጎርዮሳዊ ዘመን መቁጠሪያ<br />Ethio - Gregorian Calendar</h1>
+          <p>Connecting Two Calendar Systems</p>
+          <a href="#holidays" class="explore-btn">Explore More →</a>
+        </div>
+      </div>
+      <hr>
+    </section>
+
+    <!-- 2. CONVERTER SECTION (BOTH CONVERTERS STACKED VERTICALLY) -->
+    <section id="converter">
+      <div class="converter-box">
+        <img
+          class="photo"
+          src="img/clockcalen.jpg"
+        />
+
+        <h2>Calendar Converter</h2>
+        <p class="subtitle">Convert dates between Ethiopian and Gregorian calendars easily!</p>
+
+        <!-- CONVERTER 1: ETHIOPIAN TO GREGORIAN -->
+        <div class="date-box">
+          <div class="box-top">1. ከኢትዮጵያ ወደ ጎርጎርዮሳዊ • Ethiopian to Gregorian</div>
+          <div class="inputs">
+            <input type="number" id="eth-year" value="2019" onclick="updateEthDays()" />
+            <select id="eth-month" onclick="updateEthDays()"></select>
+            <select id="eth-day"></select>
+            <button class="convert-btn" onclick="convertEthToGreg()">↻ Convert to Gregorian</button>
+          </div>
+          <div id="eth-result" class="result-box"></div>
+        </div>
+
+        <!-- CONVERTER 2: GREGORIAN TO ETHIOPIAN -->
+        <div class="date-box">
+          <div class="box-top">2. ከጎርጎርዮሳዊ ወደ ኢትዮጵያ • Gregorian to Ethiopian</div>
+          <div class="inputs">
+            <input type="number" id="greg-year" value="2026" onclick="updateGregDays()" />
+            <select id="greg-month" onclick="updateGregDays()"></select>
+            <select id="greg-day"></select>
+            <button class="convert-btn" onclick="convertGregToEth()">↻ Convert to Ethiopian</button>
+          </div>
+          <div id="greg-result" class="result-box"></div>
+        </div>
+      </div>
+      <hr>
+    </section>
+
+    <!-- 3. HOLIDAYS SECTION (GEEZ + ENGLISH NAMES ONLY) -->
+    <section id="holidays">
+      <div class="holidays">
+        <h2>በዓላት • Holidays</h2>
+        <p class="subtitle">እምነታችንን፣ ባህላችንን እና ሀገራችንን እናክብር <br> Celebrate Our Faith, Culture and Nation</p>
+
+        <div class="badge">ሃይማኖታዊ በዓላት • Religious Holidays</div>
+        <div class="holiday-list">
+
+<a href="enku.html">Enkutatash</a>
+          <a href="tim.html">ጥምቀት(Timket）</a>
+          <a href="mes.html">መስቀል(Meskel)</a>
+          <a href="gen.html">ገና(Genna) </a>
+          <a href="fas.html">ፋሲካ (Fasika)</a>
+          <a href="fetir.html">ኢድ（Eid al Fitr）</a>
+          <a href="mwalid.html">መውሊድ（Mwalid）</a>
+          <a href="adha.html">አረፋ（Eid al adha）</a>
+
+        <div class="badge">ብሔራዊ በዓላት • National Holidays</div>
+        <div class="holiday-list">
+
+          <a href="adwa.html">የዓድዋ ድል በዓል (Adwa Victory Day)</a>
+          <a href="patriots.html">የአርበኞች ቀን (Patriots' Victory Day)</a>
+          <a href="labour.html">የሠራተኞች ቀን (Labour Day)</a>
+          <a href="nation.html">የብሔር ብሔረሰቦች ቀን (Nations and Nationalities Day)</a>
+        </div>
+      </div>
+      <hr>
+    </section>
+
+    <!-- 4. ABOUT SECTION (STACKED VERTICALLY) -->
+    <section id="about">
+      <div class="about-box">
+        <img
+          class="photo"
+          src="img/manu.jpg"
+        />
+
+        <div class="about-info">
+          <h2>About This Project</h2>
+          <p>
+          The Ethio–Gregorian Calendar is a bridge between our rich heritage and the modern world.
+          This website helps you convert dates between both calendars and view important holidays.
+          </p>
+        </div>
+
+        <div class="guide">
+          <h3>💡 How to Use</h3>
+          <ul>
+         <li><span class="tick">✓</span> Use the first box in <b>Converter</b> for Ethiopian to Gregorian.</li>
+            <li><span class="tick">✓</span> Use the second box in <b>Converter</b> for Gregorian to Ethiopian.</li>
+            <li><span class="tick">✓</span> View religious and national holidays in the <b>Holidays</b> section.</li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    — ኢትዮ–ጎርጎርዮሳዊ ዘመን መቁጠሪያ • Ethio-Gregorian Calendar —
+  </footer>
+
+  <script src="gregorian.js"></script>
+</body>
+</html>
