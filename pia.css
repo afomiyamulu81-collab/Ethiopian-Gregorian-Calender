@@ -103,7 +103,6 @@ h2 {
   padding: 80px 40px;
   background-image: url("img/banner.jpg");
   background-position: center;
-  width: 1000PX;
 }
 
 .text {
@@ -153,7 +152,6 @@ h2 {
   padding: 40px 30px;
   background-color: oldlace;
   text-align: center;
-  width: 1000PX;
 }
 
 .photo {
@@ -271,7 +269,6 @@ select {
   padding: 40px 30px;
   background-color: oldlace;
   text-align: center;
-  width: 1000PX;
 }
 
 .about-info {
