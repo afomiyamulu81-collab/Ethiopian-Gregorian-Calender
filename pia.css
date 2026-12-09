@@ -71,7 +71,7 @@ header {
 /*  3. MAIN CONTAINER & DIVIDERS*/
 
 main {
-  width: 100%;
+  width: 1000px;
   margin: 0px auto;
   background-color: floralwhite;
 }
@@ -232,7 +232,6 @@ select {
   padding: 40px 30px;
   background-color: floralwhite;
   text-align: center;
-  width: 1000PX;
 }
 
 .badge {
