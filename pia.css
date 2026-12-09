@@ -71,7 +71,7 @@ header {
 /*  3. MAIN CONTAINER & DIVIDERS*/
 
 main {
-  width: 1000px;
+  width: 100%;
   margin: 0px auto;
   background-color: floralwhite;
 }
@@ -322,24 +322,4 @@ footer {
   text-align: center;
   padding: 16px;
   font-style: italic;
-}
-@media (max-width: 768px) {
-  .nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 8px;
-  }
-  .menu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-  }
-  .nav a {
-    font-size: 14px;
-    padding: 6px 8px;
-  }
-  .flag {
-    width: 30px;
-    height: 20px;
-  }
 }
