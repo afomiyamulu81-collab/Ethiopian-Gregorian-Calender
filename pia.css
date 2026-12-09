@@ -12,6 +12,7 @@ body {
   background-color: bisque;
   color: darkslategray;
   line-height: 24px;
+  min-width: 320px;
 }
 
 /* =====================================
@@ -71,7 +72,7 @@ header {
 /*  3. MAIN CONTAINER & DIVIDERS*/
 
 main {
-  width: 100%;
+  width: 1000px;
   margin: 0px auto;
   background-color: floralwhite;
 }
