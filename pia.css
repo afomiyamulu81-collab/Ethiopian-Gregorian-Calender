@@ -12,9 +12,6 @@ body {
   background-color: bisque;
   color: darkslategray;
   line-height: 24px;
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
 }
 
 /* =====================================
@@ -34,12 +31,9 @@ header {
   width: 100%;
   max-width: 1000px;
   margin: 0 auto;
-  padding: 10px 16px;
+  padding: 12px 20px;
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 .menu {
@@ -115,7 +109,6 @@ h2 {
   padding: 80px 40px;
   background-image: url("img/banner.jpg");
   background-position: center;
-  background-size:cover ;
 }
 
 .text {
@@ -342,4 +335,7 @@ footer {
   text-align: center;
   padding: 16px;
   font-style: italic;
+}
+.badge{
+  margin: 18px auto;
 }
