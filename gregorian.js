@@ -12,8 +12,8 @@ const gregMonths = [
   "July", "August", "September", "October", "November", "December"
 ];
 
-// Anchor date: Meskerem 1, 1900 EC = September 11, 1907 GC
-const START_DATE = new Date(Date.UTC(1907, 8, 11));
+// Anchor date: Meskerem 1, 1900 EC = September 12, 1907 GC
+const START_DATE = new Date(Date.UTC(1907, 8, 12));
 const ONE_DAY = 24 * 60 * 60 * 1000;
 
 // =====================================
