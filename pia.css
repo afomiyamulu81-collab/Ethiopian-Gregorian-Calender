@@ -16,9 +16,15 @@ body {
   background-color: bisque;
   color: darkslategray;
   line-height: 24px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
 }
-img{max-width: 100%;
-height: auto;}
+img{
+  max-width: 100%;
+  height: auto;
+}
 
 /* =====================================
    2. NAVIGATION BAR (HORIZONTAL)
