@@ -71,7 +71,7 @@ header {
 /*  3. MAIN CONTAINER & DIVIDERS*/
 
 main {
-  width: 94%;
+  width: 100%;
   max-width: 1200px;
   margin: 0px auto;
   background-color: floralwhite;
